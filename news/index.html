@@ -1449,6 +1449,6 @@ function setL(l){
   try{localStorage.setItem("fsc-lang",l)}catch(e){}
 }
 document.querySelectorAll("[data-l]").forEach(function(b){b.addEventListener("click",function(){setL(b.dataset.l)})});
-(function(){var l="en";try{l=localStorage.getItem("fsc-lang")||"en"}catch(e){}setL(l)})();
+(function(){var l="en";try{l=window.__L||localStorage.getItem("fsc-lang")||"en"}catch(e){}setL(l)})();
 </script>
 </body></html>
